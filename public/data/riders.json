@@ -1,0 +1,482 @@
+{
+  "season": 2027,
+  "source": "UCI DataRide (dataride.uci.ch), Men Elite road",
+  "players": [
+    {
+      "name": "Grgur",
+      "riders": [
+        {
+          "excelName": "Remco Evenepoel",
+          "uciName": "EVENEPOEL Remco",
+          "uciObjectId": 1596046,
+          "uciId": 10058736615,
+          "team": "RED BULL - BORA - HANSGROHE",
+          "teamCode": "RBH",
+          "nation": "BE",
+          "name": "Remco Evenepoel"
+        },
+        {
+          "excelName": "Mads Pedersen",
+          "uciName": "PEDERSEN Mads",
+          "uciObjectId": 86895,
+          "uciId": 10008689564,
+          "team": "LIDL-TREK",
+          "teamCode": "LTK",
+          "nation": "DK",
+          "name": "Mads Pedersen"
+        },
+        {
+          "excelName": "Wout van Aert",
+          "uciName": "VAN AERT Wout",
+          "uciObjectId": 75859,
+          "uciId": 10007585986,
+          "team": "TEAM VISMA | LEASE A BIKE",
+          "teamCode": "TVL",
+          "nation": "BE",
+          "name": "Wout van Aert"
+        },
+        {
+          "excelName": "Brandon Mcnulty",
+          "uciName": "MCNULTY Brandon",
+          "uciObjectId": 150923,
+          "uciId": 10015092372,
+          "team": "UAE TEAM EMIRATES XRG",
+          "teamCode": "UEX",
+          "nation": "US",
+          "name": "Brandon McNulty"
+        },
+        {
+          "excelName": "Matthew Brennan",
+          "uciName": "BRENNAN Matthew",
+          "uciObjectId": 1925103,
+          "uciId": 10081910218,
+          "team": "TEAM VISMA | LEASE A BIKE",
+          "teamCode": "TVL",
+          "nation": "GB",
+          "name": "Matthew Brennan"
+        },
+        {
+          "excelName": "Tobias Halland Johannessen",
+          "uciName": "JOHANNESSEN Tobias Halland",
+          "uciObjectId": 1905765,
+          "uciId": 10079890392,
+          "team": "UNO-X MOBILITY",
+          "teamCode": "UXM",
+          "nation": "NO",
+          "name": "Tobias Halland Johannessen"
+        },
+        {
+          "excelName": "Paul Magnier",
+          "uciName": "MAGNIER Paul",
+          "uciObjectId": 1759987,
+          "uciId": 10068571102,
+          "team": "SOUDAL QUICK-STEP",
+          "teamCode": "SOQ",
+          "nation": "FR",
+          "name": "Paul Magnier"
+        },
+        {
+          "excelName": "Romain Gregoire",
+          "uciName": "GREGOIRE Romain",
+          "uciObjectId": 1759422,
+          "uciId": 10068514619,
+          "team": "GROUPAMA-FDJ UNITED",
+          "teamCode": "GFC",
+          "nation": "FR",
+          "name": "Romain Grégoire"
+        },
+        {
+          "excelName": "Jakob Omrzel",
+          "uciName": "OMRZEL Jakob",
+          "uciObjectId": 175564,
+          "uciId": 10017556475,
+          "team": "BAHRAIN VICTORIOUS",
+          "teamCode": "TBV",
+          "nation": "SI",
+          "name": "Jakob Omrzel"
+        },
+        {
+          "excelName": "Antonio Tiberi",
+          "uciName": "TIBERI Antonio",
+          "uciObjectId": 308040,
+          "uciId": 10030804049,
+          "team": "BAHRAIN VICTORIOUS",
+          "teamCode": "TBV",
+          "nation": "IT",
+          "name": "Antonio Tiberi"
+        },
+        {
+          "excelName": "Matteo Jorgenson",
+          "uciName": "JORGENSON Matteo",
+          "uciObjectId": 159567,
+          "uciId": 10015956783,
+          "team": "TEAM VISMA | LEASE A BIKE",
+          "teamCode": "TVL",
+          "nation": "US",
+          "name": "Matteo Jorgenson"
+        },
+        {
+          "excelName": "Valentin Parte Peintre",
+          "uciName": "PARET PEINTRE Valentin",
+          "uciObjectId": 1748274,
+          "uciId": 10067509859,
+          "team": "SOUDAL QUICK-STEP",
+          "teamCode": "SOQ",
+          "nation": "FR",
+          "name": "Valentin Paret-Peintre"
+        },
+        {
+          "excelName": "Tim Merlier",
+          "uciName": "MERLIER Tim",
+          "uciObjectId": 70962,
+          "uciId": 10007096239,
+          "team": "SOUDAL QUICK-STEP",
+          "teamCode": "SOQ",
+          "nation": "BE",
+          "name": "Tim Merlier"
+        },
+        {
+          "excelName": "Raul Garcia Pierna",
+          "uciName": "GARCIA PIERNA Raul",
+          "uciObjectId": 416527,
+          "uciId": 10041652790,
+          "team": "MOVISTAR TEAM",
+          "teamCode": "MOV",
+          "nation": "ES",
+          "name": "Raúl García Pierna"
+        },
+        {
+          "excelName": "Primož Roglič",
+          "uciName": "ROGLIČ Primož",
+          "uciObjectId": 88889,
+          "uciId": 10008888921,
+          "team": "RED BULL - BORA - HANSGROHE",
+          "teamCode": "RBH",
+          "nation": "SI",
+          "name": "Primož Roglič"
+        }
+      ]
+    },
+    {
+      "name": "Dodo",
+      "riders": [
+        {
+          "excelName": "Isaac del Toro",
+          "uciName": "DEL TORO Isaac",
+          "uciObjectId": 2002910,
+          "uciId": 10089274841,
+          "team": "UAE TEAM EMIRATES XRG",
+          "teamCode": "UEX",
+          "nation": "MX",
+          "name": "Isaac del Toro"
+        },
+        {
+          "excelName": "Matthieu van der Poel",
+          "uciName": "VAN DER POEL Mathieu",
+          "uciObjectId": 79462,
+          "uciId": 10007946203,
+          "team": "ALPECIN-PREMIER TECH",
+          "teamCode": "APT",
+          "nation": "NL",
+          "name": "Mathieu van der Poel"
+        },
+        {
+          "excelName": "Joao Almeida",
+          "uciName": "ALMEIDA Joao",
+          "uciObjectId": 107840,
+          "uciId": 10010784057,
+          "team": "UAE TEAM EMIRATES XRG",
+          "teamCode": "UEX",
+          "nation": "PT",
+          "name": "João Almeida"
+        },
+        {
+          "excelName": "Mattias Skjelmose",
+          "uciName": "SKJELMOSE Mattias",
+          "uciObjectId": 365033,
+          "uciId": 10036503306,
+          "team": "LIDL-TREK",
+          "teamCode": "LTK",
+          "nation": "DK",
+          "name": "Mattias Skjelmose"
+        },
+        {
+          "excelName": "Giulio Ciccone",
+          "uciName": "CICCONE Giulio",
+          "uciObjectId": 97091,
+          "uciId": 10009709175,
+          "team": "LIDL-TREK",
+          "teamCode": "LTK",
+          "nation": "IT",
+          "name": "Giulio Ciccone"
+        },
+        {
+          "excelName": "Florian Lipowitz",
+          "uciName": "LIPOWITZ Florian",
+          "uciObjectId": 2097255,
+          "uciId": 10098806507,
+          "team": "RED BULL - BORA - HANSGROHE",
+          "teamCode": "RBH",
+          "nation": "DE",
+          "name": "Florian Lipowitz"
+        },
+        {
+          "excelName": "Filippo Ganna",
+          "uciName": "GANNA Filippo",
+          "uciObjectId": 91640,
+          "uciId": 10009164056,
+          "team": "NETCOMPANY INEOS",
+          "teamCode": "NCI",
+          "nation": "IT",
+          "name": "Filippo Ganna"
+        },
+        {
+          "excelName": "Kevin Vaquelin",
+          "uciName": "VAUQUELIN Kévin",
+          "uciObjectId": 1745291,
+          "uciId": 10067207644,
+          "team": "NETCOMPANY INEOS",
+          "teamCode": "NCI",
+          "nation": "FR",
+          "name": "Kévin Vauquelin"
+        },
+        {
+          "excelName": "Thibau Nys",
+          "uciName": "NYS Thibau",
+          "uciObjectId": 1721034,
+          "uciId": 10065004835,
+          "team": "LIDL-TREK",
+          "teamCode": "LTK",
+          "nation": "BE",
+          "name": "Thibau Nys"
+        },
+        {
+          "excelName": "Enris Mas",
+          "uciName": "MAS Enric",
+          "uciObjectId": 109803,
+          "uciId": 10008685726,
+          "team": "MOVISTAR TEAM",
+          "teamCode": "MOV",
+          "nation": "ES",
+          "name": "Enric Mas"
+        },
+        {
+          "excelName": "Lukas Kubis",
+          "uciName": "KUBIŠ Lukáš",
+          "uciObjectId": 234791,
+          "uciId": 10023479135,
+          "team": "UNIBET ROSE ROCKETS",
+          "teamCode": "URR",
+          "nation": "SK",
+          "name": "Lukáš Kubiš"
+        },
+        {
+          "excelName": "Tobias Lund Andresen",
+          "uciName": "LUND ANDRESEN Tobias",
+          "uciObjectId": 482927,
+          "uciId": 10048292745,
+          "team": "DECATHLON CMA CGM TEAM",
+          "teamCode": "DCT",
+          "nation": "DK",
+          "name": "Tobias Lund Andresen"
+        },
+        {
+          "excelName": "Ben Healy",
+          "uciName": "HEALY Ben",
+          "uciObjectId": 235075,
+          "uciId": 10023507528,
+          "team": "EF EDUCATION - EASYPOST",
+          "teamCode": "EFE",
+          "nation": "IE",
+          "name": "Ben Healy"
+        },
+        {
+          "excelName": "Olav Kooij",
+          "uciName": "KOOIJ Olav",
+          "uciObjectId": 227110,
+          "uciId": 10022711017,
+          "team": "DECATHLON CMA CGM TEAM",
+          "teamCode": "DCT",
+          "nation": "NL",
+          "name": "Olav Kooij"
+        },
+        {
+          "excelName": "Jasper Stuyvven",
+          "uciName": "STUYVEN Jasper",
+          "uciObjectId": 68235,
+          "uciId": 10006823528,
+          "team": "SOUDAL QUICK-STEP",
+          "teamCode": "SOQ",
+          "nation": "BE",
+          "name": "Jasper Stuyven"
+        }
+      ]
+    },
+    {
+      "name": "Martin",
+      "riders": [
+        {
+          "excelName": "Jonas Vingegaard",
+          "uciName": "VINGEGAARD HANSEN Jonas",
+          "uciObjectId": 112082,
+          "uciId": 10011208231,
+          "team": "TEAM VISMA | LEASE A BIKE",
+          "teamCode": "TVL",
+          "nation": "DK",
+          "name": "Jonas Vingegaard"
+        },
+        {
+          "excelName": "Paul Seixas",
+          "uciName": "SEIXAS Paul",
+          "uciObjectId": 1734707,
+          "uciId": 10066169542,
+          "team": "DECATHLON CMA CGM TEAM",
+          "teamCode": "DCT",
+          "nation": "FR",
+          "name": "Paul Seixas"
+        },
+        {
+          "excelName": "Tom Pidcock",
+          "uciName": "PIDCOCK Tom",
+          "uciObjectId": 109775,
+          "uciId": 10010977552,
+          "team": "PINARELLO-Q36.5 PRO CYCLING TEAM",
+          "teamCode": "PQT",
+          "nation": "GB",
+          "name": "Tom Pidcock"
+        },
+        {
+          "excelName": "Felix Gall",
+          "uciName": "GALL Felix",
+          "uciObjectId": 150925,
+          "uciId": 10015092574,
+          "team": "DECATHLON CMA CGM TEAM",
+          "teamCode": "DCT",
+          "nation": "AT",
+          "name": "Felix Gall"
+        },
+        {
+          "excelName": "Jasper Philipsen",
+          "uciName": "PHILIPSEN Jasper",
+          "uciObjectId": 148275,
+          "uciId": 10014827543,
+          "team": "ALPECIN-PREMIER TECH",
+          "teamCode": "APT",
+          "nation": "BE",
+          "name": "Jasper Philipsen"
+        },
+        {
+          "excelName": "Mauro Schmid",
+          "uciName": "SCHMID Mauro",
+          "uciObjectId": 109483,
+          "uciId": 10010948351,
+          "team": "TEAM JAYCO ALULA",
+          "teamCode": "JAY",
+          "nation": "CH",
+          "name": "Mauro Schmid"
+        },
+        {
+          "excelName": "Richard Carapaz",
+          "uciName": "CARAPAZ Richard",
+          "uciObjectId": 91656,
+          "uciId": 10009165672,
+          "team": "EF EDUCATION - EASYPOST",
+          "teamCode": "EFE",
+          "nation": "EC",
+          "name": "Richard Carapaz"
+        },
+        {
+          "excelName": "Andreas Leknessund",
+          "uciName": "LEKNESSUND Andreas",
+          "uciObjectId": 155023,
+          "uciId": 10015502301,
+          "team": "UNO-X MOBILITY",
+          "teamCode": "UXM",
+          "nation": "NO",
+          "name": "Andreas Leknessund"
+        },
+        {
+          "excelName": "Juan Ayuso",
+          "uciName": "AYUSO Juan",
+          "uciObjectId": 415141,
+          "uciId": 10041514162,
+          "team": "LIDL-TREK",
+          "teamCode": "LTK",
+          "nation": "ES",
+          "name": "Juan Ayuso"
+        },
+        {
+          "excelName": "Lenny Martinez",
+          "uciName": "MARTINEZ Lenny Sydney",
+          "uciObjectId": 1843476,
+          "uciId": 10073681180,
+          "team": "BAHRAIN VICTORIOUS",
+          "teamCode": "TBV",
+          "nation": "FR",
+          "name": "Lenny Martinez"
+        },
+        {
+          "excelName": "Jarno Widar",
+          "uciName": "WIDAR Jarno",
+          "uciObjectId": 1722179,
+          "uciId": 10065119316,
+          "team": "LOTTO INTERMARCHÉ",
+          "teamCode": "LOI",
+          "nation": "BE",
+          "name": "Jarno Widar"
+        },
+        {
+          "excelName": "Oscar Onley",
+          "uciName": "ONLEY Oscar",
+          "uciObjectId": 1710249,
+          "uciId": 10064124155,
+          "team": "NETCOMPANY INEOS",
+          "teamCode": "NCI",
+          "nation": "GB",
+          "name": "Oscar Onley"
+        },
+        {
+          "excelName": "Davide Piganzoli",
+          "uciName": "PIGANZOLI Davide",
+          "uciObjectId": 292109,
+          "uciId": 10029210926,
+          "team": "TEAM VISMA | LEASE A BIKE",
+          "teamCode": "TVL",
+          "nation": "IT",
+          "name": "Davide Piganzoli"
+        },
+        {
+          "excelName": "Ivan Romeo",
+          "uciName": "ROMEO Ivan",
+          "uciObjectId": 418882,
+          "uciId": 10041888220,
+          "team": "MOVISTAR TEAM",
+          "teamCode": "MOV",
+          "nation": "ES",
+          "name": "Ivan Romeo"
+        },
+        {
+          "excelName": "Jonathan Milan",
+          "uciName": "MILAN Jonathan",
+          "uciObjectId": 301151,
+          "uciId": 10030115147,
+          "team": "LIDL-TREK",
+          "teamCode": "LTK",
+          "nation": "IT",
+          "name": "Jonathan Milan"
+        }
+      ]
+    }
+  ],
+  "ghosts": [
+    {
+      "excelName": "Tadej Pogačar",
+      "uciName": "POGAČAR Tadej",
+      "uciObjectId": 149727,
+      "team": "UAE TEAM EMIRATES XRG",
+      "teamCode": "UEX",
+      "nation": "SI",
+      "name": "Tadej Pogačar"
+    }
+  ]
+}

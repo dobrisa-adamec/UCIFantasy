@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>UCI Fantasy 2027</title>
+  <meta name="description" content="Grgur, Dodo i Martin: tko će skupiti najviše UCI bodova u 2027.">
+  <meta name="theme-color" content="#f4f4f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="UCI Fantasy">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <img src="icons/icon-192.png" alt="">
+    <h1 id="title">UCI Fantasy</h1>
+    <div class="upd" id="upd"></div>
+  </header>
+  <main id="view"><p class="muted" style="text-align:center;padding:40px">Učitavam…</p></main>
+  <nav class="tabs" id="tabs">
+    <a href="#/" data-tab="home"><span class="ic">🏆</span>Poredak</a>
+    <a href="#/sezona" data-tab="sezona"><span class="ic">📈</span>Sezona</a>
+    <a href="#/novosti" data-tab="novosti"><span class="ic">📰</span>Novosti</a>
+    <a href="#/momcad" data-tab="momcad"><span class="ic">🚴</span>Momčadi</a>
+  </nav>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
